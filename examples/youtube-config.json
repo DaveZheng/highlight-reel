@@ -1,0 +1,38 @@
+{
+  "source": {
+    "type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  },
+  "analyzers": {
+    "commentVelocity": {
+      "enabled": true,
+      "weight": 0.5,
+      "threshold": 0.3,
+      "windowSize": 30
+    },
+    "audioVolume": {
+      "enabled": true,
+      "weight": 0.3,
+      "threshold": 0.4,
+      "windowSize": 2
+    },
+    "motion": {
+      "enabled": true,
+      "weight": 0.2,
+      "threshold": 0.3,
+      "windowSize": 5
+    }
+  },
+  "detection": {
+    "minHighlightDuration": 5,
+    "maxHighlightDuration": 30,
+    "minScore": 0.3,
+    "maxHighlights": 10,
+    "mergeThreshold": 10
+  },
+  "output": {
+    "format": "compilation",
+    "directory": "./outputs",
+    "includeMetadata": true
+  }
+}

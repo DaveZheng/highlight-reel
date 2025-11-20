@@ -1,0 +1,38 @@
+{
+  "source": {
+    "type": "twitch_vod",
+    "url": "https://www.twitch.tv/videos/1234567890"
+  },
+  "analyzers": {
+    "commentVelocity": {
+      "enabled": false,
+      "weight": 0,
+      "threshold": 0.3,
+      "windowSize": 30
+    },
+    "audioVolume": {
+      "enabled": true,
+      "weight": 0.6,
+      "threshold": 0.5,
+      "windowSize": 2
+    },
+    "motion": {
+      "enabled": true,
+      "weight": 0.4,
+      "threshold": 0.4,
+      "windowSize": 5
+    }
+  },
+  "detection": {
+    "minHighlightDuration": 10,
+    "maxHighlightDuration": 45,
+    "minScore": 0.4,
+    "maxHighlights": 8,
+    "mergeThreshold": 15
+  },
+  "output": {
+    "format": "mp4",
+    "directory": "./outputs",
+    "includeMetadata": true
+  }
+}
