@@ -1,0 +1,36 @@
+{
+  "source": {
+    "type": "local_file",
+    "filePath": "/path/to/your/video.mp4"
+  },
+  "analyzers": {
+    "commentVelocity": {
+      "enabled": false,
+      "weight": 0
+    },
+    "audioVolume": {
+      "enabled": true,
+      "weight": 0.7,
+      "threshold": 0.5,
+      "windowSize": 2
+    },
+    "motion": {
+      "enabled": true,
+      "weight": 0.3,
+      "threshold": 0.4,
+      "windowSize": 5
+    }
+  },
+  "detection": {
+    "minHighlightDuration": 5,
+    "maxHighlightDuration": 30,
+    "minScore": 0.35,
+    "maxHighlights": 12,
+    "mergeThreshold": 8
+  },
+  "output": {
+    "format": "mp4",
+    "directory": "./outputs",
+    "includeMetadata": true
+  }
+}

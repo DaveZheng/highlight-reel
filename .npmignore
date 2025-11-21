@@ -1,0 +1,40 @@
+# Source files
+src/
+tests/
+examples/
+
+# Configuration
+tsconfig.json
+.eslintrc.json
+.prettierrc.json
+jest.config.js
+
+# Development
+*.test.ts
+*.spec.ts
+coverage/
+.nyc_output/
+
+# Documentation (except README)
+docs/
+CLAUDE.md
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+*.tsbuildinfo
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+tmp/
+temp/
+downloads/
+outputs/
+*.log
